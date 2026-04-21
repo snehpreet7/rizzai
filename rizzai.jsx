@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 
 // 🔑 REPLACE THESE WITH YOUR OWN
-const ANTHROPIC_API_KEY = "YOUR_API_KEY_HERE";
+your api key here
 const STRIPE_PAYMENT_LINK = "https://buy.stripe.com/YOUR_LINK_HERE"; // your Stripe link
 const FREE_LIMIT = 5;
 
